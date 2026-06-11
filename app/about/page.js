@@ -3,10 +3,10 @@ import PageWrapper from "@/components/PageWrapper";
 import { motion } from "framer-motion";
 
 const team = [
-  { name: "Amara", role: "Head Barista", emoji: "☕" },
-  { name: "Sisi", role: "Creative Director", emoji: "🌸" },
-  { name: "Kamali", role: "Operations Lead", emoji: "✨" },
-  { name: "Reva", role: "Community Manager", emoji: "🌺" },
+  { name: "Ama", role: "Head Barista", emoji: "☕" },
+  { name: "Amel", role: "Creative Director", emoji: "🌸" },
+  { name: "Firda", role: "Operations Lead", emoji: "✨" },
+  { name: "BBB", role: "Community Manager", emoji: "🌺" },
 ];
 
 const values = [
